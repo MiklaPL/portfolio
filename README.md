@@ -8,7 +8,7 @@ A personal portfolio you navigate by typing. No menus to dig through: open the t
 
 **[Open the live terminal →](https://miklapl.github.io/portfolio/)**
 
-[![Screenshot of Mikla’s terminal portfolio in Neon Purple, with the ASCII welcome art and help output](docs/terminal-preview.png)](https://miklapl.github.io/portfolio/)
+[![Screenshot of Mikla’s terminal portfolio in Racing Yellow, with the ASCII welcome art and help output](docs/terminal-preview-yellow.png)](https://miklapl.github.io/portfolio/)
 
 ## A few commands to try
 
