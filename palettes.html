@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mikla — Palette previews</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .palette-page { width: min(60rem, calc(100% - 2rem)); margin-inline: auto; padding-block: 2rem; }
+    .palette-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 1rem; margin-block: 1.5rem; }
+    .palette { border: 1px solid var(--line); border-block-start: 3px solid var(--accent); border-radius: .8rem; background: var(--page); }
+    .palette-label { padding: .6rem 1rem 0; color: var(--muted); font-size: .8rem; }
+    .palette-sample { margin: .75rem; padding: 1rem; border-radius: .4rem; background: var(--surface); color: var(--ink); }
+    .palette h2 { margin: 0 0 .4rem; font-size: 1.15rem; }
+    .sample-prompt { color: var(--accent); margin-top: .75rem; }
+    .swatches { display: flex; flex-wrap: wrap; gap: .4rem 1rem; padding: 0; margin: .75rem 0 0; list-style: none; font-size: .85rem; }
+    .swatches li { display: flex; align-items: center; gap: .4rem; }
+    .swatches i { width: .9rem; height: .9rem; border: 1px solid #777; border-radius: .2rem; background: var(--swatch); }
+  </style>
+</head>
+<body class="palette-page">
+  <header>
+    <a href="index.html">← Back to portfolio</a>
+    <h1>Terminal palettes</h1>
+    <p class="muted">Compare the four themes available in the portfolio header.</p>
+  </header>
+  <main class="palette-grid">
+    <article class="palette">
+      <p class="palette-label">Default palette</p>
+      <div class="palette-sample">
+        <h2>Racing Yellow</h2>
+        <p>Near-black and vivid yellow, like a pit-lane sign.</p>
+        <p class="sample-prompt">mikla@portfolio:~$</p>
+        <ul class="swatches" aria-label="Background, surface, and accent colors">
+          <li><i style="--swatch: var(--page)"></i><code>#080808</code></li><li><i style="--swatch: var(--surface)"></i><code>#111111</code></li><li><i style="--swatch: var(--accent)"></i><code>#FFDA00</code></li>
+        </ul>
+      </div>
+    </article>
+    <article class="palette" data-theme="retro-amber">
+      <p class="palette-label">Alternative 01</p>
+      <div class="palette-sample">
+        <h2>Retro Amber</h2>
+        <p>Warm charcoal and amber, inspired by old monochrome monitors.</p>
+        <p class="sample-prompt">mikla@portfolio:~$</p>
+        <ul class="swatches" aria-label="Background, surface, and accent colors">
+          <li><i style="--swatch: var(--page)"></i><code>#120E09</code></li><li><i style="--swatch: var(--surface)"></i><code>#20170D</code></li><li><i style="--swatch: var(--accent)"></i><code>#FFB347</code></li>
+        </ul>
+      </div>
+    </article>
+    <article class="palette" data-theme="phosphor-green">
+      <p class="palette-label">Alternative 02</p>
+      <div class="palette-sample">
+        <h2>Phosphor Green</h2>
+        <p>Green-tinted black and bright mint for a classic CRT look.</p>
+        <p class="sample-prompt">mikla@portfolio:~$</p>
+        <ul class="swatches" aria-label="Background, surface, and accent colors">
+          <li><i style="--swatch: var(--page)"></i><code>#080F0C</code></li><li><i style="--swatch: var(--surface)"></i><code>#101B16</code></li><li><i style="--swatch: var(--accent)"></i><code>#79F2A6</code></li>
+        </ul>
+      </div>
+    </article>
+    <article class="palette" data-theme="midnight-cyan">
+      <p class="palette-label">Alternative 03</p>
+      <div class="palette-sample">
+        <h2>Midnight Cyan</h2>
+        <p>Deep navy and icy blue for a cooler, quieter terminal.</p>
+        <p class="sample-prompt">mikla@portfolio:~$</p>
+        <ul class="swatches" aria-label="Background, surface, and accent colors">
+          <li><i style="--swatch: var(--page)"></i><code>#090E18</code></li><li><i style="--swatch: var(--surface)"></i><code>#121B2C</code></li><li><i style="--swatch: var(--accent)"></i><code>#7DE6FF</code></li>
+        </ul>
+      </div>
+    </article>
+  </main>
+</body>
+</html>

@@ -1,0 +1,11 @@
+Font Awesome Free 6.7.2 — Hourglass Half (Solid)
+Copyright Fonticons, Inc.
+Source: https://fontawesome.com/icons/hourglass-half?f=classic&s=solid
+Icon license: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+The original SVG path is used unchanged, with the site's theme color applied.
+
+Font Awesome Free 6.7.2 — LinkedIn (Brands)
+Copyright Fonticons, Inc.
+Source: https://fontawesome.com/icons/linkedin
+Icon license: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+The original SVG path is used unchanged, with the site's theme color applied. LinkedIn is a trademark of its owner.
