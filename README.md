@@ -24,6 +24,8 @@ Use **↑ / ↓** to revisit commands, **Tab** to complete a unique match, or `c
 
 ## Behind the prompt
 
+I created this portfolio to test what GPT 6.2 Sol can do in the Pi Harness.
+
 Built with **React**, set in **JetBrains Mono**, and served as a static site on **GitHub Pages**. The welcome screen types itself out and respects reduced-motion settings. The shell is simulated: it never runs commands on your computer.
 
 This repo contains the deployed build. Open `index.html` directly for an offline preview; no server or setup is needed.
