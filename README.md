@@ -8,7 +8,7 @@ A personal portfolio you navigate by typing. No menus to dig through: open the t
 
 **[Open the live terminal →](https://miklapl.github.io/portfolio/)**
 
-[![Screenshot of Mikla’s terminal portfolio in Racing Yellow, with the ASCII welcome art and help output](docs/terminal-preview.png)](https://miklapl.github.io/portfolio/)
+[![Screenshot of Mikla’s terminal portfolio in Neon Purple, with the ASCII welcome art and help output](docs/terminal-preview.png)](https://miklapl.github.io/portfolio/)
 
 ## A few commands to try
 
@@ -20,7 +20,7 @@ A personal portfolio you navigate by typing. No menus to dig through: open the t
 | `contact` | My LinkedIn profile |
 | `toucan` | His majesty |
 
-Use **↑ / ↓** to revisit commands, **Tab** to complete a unique match, or `clear` to start with a clean screen. The four dots next to **MIKLA** switch between Racing Yellow, Retro Amber, Phosphor Green, and Midnight Cyan.
+Use **↑ / ↓** to revisit commands, **Tab** to complete a unique match, or `clear` to start with a clean screen. The five dots next to **MIKLA** switch between Racing Yellow, Retro Amber, Phosphor Green, Midnight Cyan, and Neon Purple.
 
 ## Behind the prompt
 

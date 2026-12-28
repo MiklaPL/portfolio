@@ -38,6 +38,12 @@
   --toolbar: #19253a;
   --accent: #7de6ff;
 }
+[data-theme="neon-purple"] {
+  --page: #100a17;
+  --surface: #1a1025;
+  --toolbar: #231630;
+  --accent: #d3a6ff;
+}
 
 *, *::before, *::after { box-sizing: border-box; }
 [hidden] { display: none !important; }
