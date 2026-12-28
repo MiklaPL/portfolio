@@ -4,6 +4,8 @@ A bilingual, terminal-style personal portfolio built with React. It’s a static
 
 **[Open the portfolio](https://miklapl.github.io/portfolio/)**
 
+[![Portfolio preview in the Racing Yellow theme, showing the language switch and help output](docs/terminal-preview-yellow.png)](https://miklapl.github.io/portfolio/)
+
 ## Getting started
 
 - **Desktop:** Type `help` and press Enter. Press **Tab** to complete a unique command or use **↑ / ↓** to revisit past commands.
