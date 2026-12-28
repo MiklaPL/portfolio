@@ -10,16 +10,6 @@ A personal portfolio you navigate by typing. No menus to dig through: open the t
 
 [![Screenshot of Mikla’s terminal portfolio in Racing Yellow, with the ASCII welcome art and help output](docs/terminal-preview-yellow.png)](https://miklapl.github.io/portfolio/)
 
-## A few commands to try
-
-| Command | What it shows |
-| :--- | :--- |
-| `about` | A short introduction, from cybersecurity to bass guitar |
-| `projects` | What I’m building, including a Raspberry Pi DNS sinkhole |
-| `education` | My studies and specializations at WSB Merito Gdańsk |
-| `contact` | My LinkedIn profile |
-| `toucan` | His majesty |
-
 Use **↑ / ↓** to revisit commands, **Tab** to complete a unique match, or `clear` to start with a clean screen. The five dots next to **MIKLA** switch between Racing Yellow, Retro Amber, Phosphor Green, Midnight Cyan, and Neon Purple.
 
 ## Behind the prompt
