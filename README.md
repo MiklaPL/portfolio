@@ -1,21 +1,31 @@
 # Mikla’s Terminal Portfolio
 
-A personal portfolio you explore like a terminal. Type a command to learn about my background, browse my projects, or find my contact details. It’s a simulated shell: the commands only interact with the website.
+```text
+mikla@portfolio:~$ help
+```
 
-**Live site:** [miklapl.github.io/portfolio/](https://miklapl.github.io/portfolio/)
+A personal portfolio you navigate by typing. No menus to dig through: open the terminal, run `help`, and see where it takes you.
 
-## Start here
+**[Open the live terminal →](https://miklapl.github.io/portfolio/)**
+
+[![Screenshot of Mikla’s terminal portfolio in Racing Yellow, with the ASCII welcome art and help output](docs/terminal-preview.png)](https://miklapl.github.io/portfolio/)
+
+## A few commands to try
 
 | Command | What it shows |
-| --- | --- |
-| `help` | Available commands |
-| `about` | A short introduction |
-| `projects` | What I’m building |
-| `education` | My studies and specializations |
-| `contact` | How to find me |
+| :--- | :--- |
+| `about` | A short introduction, from cybersecurity to bass guitar |
+| `projects` | What I’m building, including a Raspberry Pi DNS sinkhole |
+| `education` | My studies and specializations at WSB Merito Gdańsk |
+| `contact` | My LinkedIn profile |
+| `toucan` | His majesty |
 
-Use **↑ / ↓** to recall commands, **Tab** to complete a unique match, or the four colored dots to switch themes.
+Use **↑ / ↓** to revisit commands, **Tab** to complete a unique match, or `clear` to start with a clean screen. The four dots next to **MIKLA** switch between Racing Yellow, Retro Amber, Phosphor Green, and Midnight Cyan.
 
-## About this repository
+## Behind the prompt
 
-This repository contains the static build deployed to GitHub Pages. You can also open `index.html` directly in your browser. The interface was built with React, uses JetBrains Mono, and takes inspiration from [navnee1h/terminal-portfolio](https://github.com/navnee1h/terminal-portfolio).
+Built with **React**, set in **JetBrains Mono**, and served as a static site on **GitHub Pages**. The welcome screen types itself out and respects reduced-motion settings. The shell is simulated: it never runs commands on your computer.
+
+This repo contains the deployed build. Open `index.html` directly for an offline preview; no server or setup is needed.
+
+Terminal layout inspired by [navnee1h/terminal-portfolio](https://github.com/navnee1h/terminal-portfolio).
