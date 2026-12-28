@@ -1,23 +1,48 @@
-# Mikla’s Terminal Portfolio
+# Mikla — Portfolio
 
-```text
-mikla@portfolio:~$ help
-```
+A bilingual, terminal-style personal portfolio built with React. It’s a static site: commands run inside the page, not on your device.
 
-A personal portfolio you navigate by typing. No menus to dig through: open the terminal, run `help`, and see where it takes you.
+**[Open the portfolio](https://miklapl.github.io/portfolio/)**
 
-**[Open the live terminal →](https://miklapl.github.io/portfolio/)**
+## Getting started
 
-[![Screenshot of Mikla’s terminal portfolio in Racing Yellow, with the ASCII welcome art and help output](docs/terminal-preview-yellow.png)](https://miklapl.github.io/portfolio/)
+- **Desktop:** Type `help` and press Enter. Press **Tab** to complete a unique command or use **↑ / ↓** to revisit past commands.
+- **Mobile:** Tap the highlighted `help` text, then tap a command in the list. You can also type commands.
+- **Language and theme:** Use **EN / PL** in the top-right to switch languages. The interface and existing output translate without changing what you type. The color dots switch themes.
 
-Use **↑ / ↓** to revisit commands, **Tab** to complete a unique match, or `clear` to start with a clean screen. The five dots next to **MIKLA** switch between Racing Yellow, Retro Amber, Phosphor Green, Midnight Cyan, and Neon Purple.
+## Commands
 
-## Behind the prompt
+| Command | What it shows |
+| --- | --- |
+| `help` | Available commands |
+| `about` | A short introduction |
+| `projects` | Current and past projects |
+| `education` | Education and training |
+| `certs` | Certifications and progress |
+| `contact` | How to get in touch |
+| `albums` | Most-listened albums |
+| `gigs` | Concerts I attended :) |
+| `toucan` | A toucan rendered in ASCII art |
+| `clear` | Clears the terminal transcript |
 
-I created this portfolio to test what GPT 6.2 Sol can do in the Pi Harness.
+## What’s new
 
-Built with **React**, set in **JetBrains Mono**, and served as a static site on **GitHub Pages**. The welcome screen types itself out and respects reduced-motion settings. The shell is simulated: it never runs commands on your computer.
+- **English and Polish:** The switch remembers your choice. The “Hello friend.” greeting and browser tab title stay unchanged.
+- **Typo recovery:** If you type `projets`, the terminal suggests `projects` and asks `[y/n]`. Type or tap `y` to run it, or `n` to dismiss it.
+- **Concert gallery:** `gigs` shows three photos from Metallica in Chorzów, Poland · May 2026. Open a thumbnail to see the full photo, then close it with **×** or **Esc**.
+- **Filename-style output:** Mr. Robot–inspired labels such as `showing-gigs.zip` appear above command results. They’re labels, not downloads.
+- **Welcome screen:** A larger MIKLA wordmark, more space below the greeting, and a phone-icon hint for touch controls.
 
-This repo contains the deployed build. Open `index.html` directly for an offline preview; no server or setup is needed.
+<details>
+<summary>ASCII art Easter eggs (spoilers)</summary>
 
-Terminal layout inspired by [navnee1h/terminal-portfolio](https://github.com/navnee1h/terminal-portfolio).
+- Click or tap the welcome cat five times for a brief rainbow effect and a meow.
+- Run `toucan`, then click or tap the bird five times for a golden spotlight and a ten-second opera clip.
+
+</details>
+
+## Preview this repository
+
+This repository contains the static site served by GitHub Pages. Open `index.html` in a browser to preview it locally. No backend or environment variables are required.
+
+Inspired by [terminal-portfolio](https://github.com/navnee1h/terminal-portfolio).
