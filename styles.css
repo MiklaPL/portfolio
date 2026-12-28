@@ -106,14 +106,14 @@ html:has(.output .ascii-figure)::-webkit-scrollbar, .ascii-art::-webkit-scrollba
 .echo span:last-child { white-space: pre-wrap; }
 .command-error, .help-list dt { color: var(--accent); }
 .help-list div { display: grid; grid-template-columns: 9ch minmax(0, 1fr); gap: .75rem; }
-.project-list, .education-list { margin: 0; padding: 0; list-style: none; }
+.project-list, .education-list, .cert-list { margin: 0; padding: 0; list-style: none; }
 .album-list { margin: 0; padding-inline-start: 2rem; }
 .album-list strong { color: var(--ink); }
-.project-list li + li { margin-top: .35rem; }
+.project-list li + li, .cert-list li + li { margin-top: .35rem; }
 .education-list li + li { margin-top: .75rem; }
-.project-list strong, .education-list strong { color: var(--ink); }
-.project-status { display: inline-flex; align-items: center; gap: .4em; color: var(--accent); white-space: nowrap; }
+.project-list strong, .education-list strong, .cert-list strong { color: var(--ink); }
+.item-status { display: inline-flex; align-items: center; gap: .4em; color: var(--accent); white-space: nowrap; }
 .social-link { display: inline-flex; align-items: baseline; gap: .4em; max-inline-size: 100%; }
 .social-link span { min-inline-size: 0; overflow-wrap: anywhere; }
-.project-status svg, .social-link svg { flex: none; }
+.item-status svg, .social-link svg { flex: none; }
 
