@@ -93,9 +93,7 @@ h1 { margin-block: .7rem .55rem; font-size: clamp(1.5rem, 5.2vw, 3.1rem); line-h
   .welcome { grid-template-columns: minmax(0, 1fr); }
 }
 .terminal-hint { margin-block: .6rem .2rem; color: var(--muted); }
-.touch-hint { display: none; align-items: baseline; gap: .55em; margin-block-end: 1rem; color: #a3a3a3; font-size: .875rem; }
-@media (pointer: coarse) { .touch-hint { display: flex; } }
-.touch-hint svg { flex: none; align-self: flex-start; margin-block-start: .25em; }
+@media (any-pointer: coarse) { .terminal-hint .inline-command { min-block-size: 44px; min-inline-size: 44px; } }
 .inline-command { padding: 0; border: 0; background: transparent; color: var(--accent); font: inherit; cursor: pointer; text-decoration: underline; text-underline-offset: .15em; }
 .prompt { position: sticky; inset-block-end: 0; display: flex; align-items: baseline; gap: 1ch; padding-block: .6rem max(.6rem, env(safe-area-inset-bottom)); background: var(--page); }
 .prompt label { flex: none; white-space: nowrap; }

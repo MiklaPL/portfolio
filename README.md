@@ -8,7 +8,8 @@ A bilingual, terminal-style personal portfolio built with React. It’s a static
 
 ## Getting started
 
-- **Desktop or mobile:** Type `help` or click/tap the highlighted command to fill the prompt, then press **Enter** to run it. Command names in the help list work the same way.
+- **Desktop:** Type or click `help`, then press **Enter**. Clicking a command in the help list fills the prompt; press **Enter** to run it.
+- **Mobile:** Tap `help`, then tap any listed command to run it immediately. You can also type a command and press **Enter**.
 - **Keyboard shortcuts:** Press **Tab** to complete a unique command or use **↑ / ↓** to revisit past commands.
 - **Language and theme:** Use **EN / PL** in the top-right to switch languages. The interface and existing output translate without changing what you type. The color dots switch themes.
 
