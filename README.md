@@ -4,12 +4,12 @@ A bilingual, terminal-style personal portfolio built with React. It’s a static
 
 **[Open the portfolio](https://miklapl.github.io/portfolio/)**
 
-[![Portfolio preview in the Racing Yellow theme, showing the language switch and help output](docs/terminal-preview-yellow.png)](https://miklapl.github.io/portfolio/)
+[![Portfolio preview in Racing Yellow showing the About command, framed character portraits, and Mookla’s Raider.IO score](docs/terminal-preview-yellow.png)](https://miklapl.github.io/portfolio/)
 
 ## Getting started
 
-- **Desktop:** Type `help` and press Enter. Press **Tab** to complete a unique command or use **↑ / ↓** to revisit past commands.
-- **Mobile:** Tap the highlighted `help` text, then tap a command in the list. You can also type commands.
+- **Desktop or mobile:** Type `help` or click/tap the highlighted command to fill the prompt, then press **Enter** to run it. Command names in the help list work the same way.
+- **Keyboard shortcuts:** Press **Tab** to complete a unique command or use **↑ / ↓** to revisit past commands.
 - **Language and theme:** Use **EN / PL** in the top-right to switch languages. The interface and existing output translate without changing what you type. The color dots switch themes.
 
 ## Commands
@@ -17,7 +17,7 @@ A bilingual, terminal-style personal portfolio built with React. It’s a static
 | Command | What it shows |
 | --- | --- |
 | `help` | Available commands |
-| `about` | A short introduction |
+| `about` | A short introduction, game characters, and Mookla’s Raider.IO snapshot |
 | `projects` | Current and past projects |
 | `education` | Education and training |
 | `certs` | Certifications and progress |
@@ -25,15 +25,18 @@ A bilingual, terminal-style personal portfolio built with React. It’s a static
 | `albums` | Most-listened albums |
 | `gigs` | Concerts I attended :) |
 | `toucan` | A toucan rendered in ASCII art |
+| `secrets` | Easter egg discovery progress without spoilers |
+| `settings` | Controls for the intro and filename animations |
 | `clear` | Clears the terminal transcript |
 
-## What’s new
+## Highlights
 
 - **English and Polish:** The switch remembers your choice. The “Hello friend.” greeting and browser tab title stay unchanged.
 - **Typo recovery:** If you type `projets`, the terminal suggests `projects` and asks `[y/n]`. Type or tap `y` to run it, or `n` to dismiss it.
 - **Concert gallery:** `gigs` shows three photos from Metallica in Chorzów, Poland · May 2026. Open a thumbnail to see the full photo, then close it with **×** or **Esc**.
-- **Filename-style output:** Mr. Robot–inspired labels such as `showing-gigs.zip` appear above command results. They’re labels, not downloads.
-- **Welcome screen:** A larger MIKLA wordmark, more space below the greeting, and a phone-icon hint for touch controls.
+- **Filename decoder:** Filename-style labels scramble, resolve, and briefly hold still. The effect follows the selected theme and respects reduced-motion preferences.
+- **Local preferences:** Animation settings and Easter egg progress are saved in your browser. No account is needed.
+- **WoW profile:** The Restoration Shaman card links to Mookla’s Raider.IO profile on Burning Legion (EU). The displayed score is a snapshot from the published build, not a live request.
 
 <details>
 <summary>ASCII art Easter eggs (spoilers)</summary>

@@ -9,3 +9,14 @@ Copyright Fonticons, Inc.
 Source: https://fontawesome.com/icons/linkedin
 Icon license: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
 The original SVG path is used unchanged, with the site's theme color applied. LinkedIn is a trademark of its owner.
+
+Gaming portrait placeholders (check reuse terms before publishing)
+- Restoration Shaman and Holy Paladin specialization icons: Blizzard Entertainment, World of Warcraft.
+  https://render.worldofwarcraft.com/us/icons/56/spell_nature_magicimmunity.jpg
+  https://render.worldofwarcraft.com/us/icons/56/spell_holy_holybolt.jpg
+- Bard champion icon: Riot Games, League of Legends Data Dragon.
+  https://ddragon.leagueoflegends.com/cdn/15.10.1/img/champion/Bard.png
+- Ivy hero portrait: Valve, Deadlock, hosted by Deadlock Coach.
+  https://game.deadlock.coach/vpk/panorama/images/heroes/tengu_vertical.webp
+- Anduin hero portrait: Blizzard Entertainment, Heroes of the Storm, hosted by Heroes Tool Chest.
+  https://github.com/HeroesToolChest/heroes-images/blob/main/heroesimages/heroportraits/storm_ui_ingame_hero_leaderboard_anduin.png
