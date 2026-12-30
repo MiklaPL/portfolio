@@ -93,6 +93,7 @@ h1 { margin-block: .7rem .55rem; font-size: clamp(1.5rem, 5.2vw, 3.1rem); line-h
   .welcome { grid-template-columns: minmax(0, 1fr); }
 }
 .terminal-hint { margin-block: .6rem .2rem; color: var(--muted); }
+[data-touch-commands] .terminal-hint .inline-command { min-block-size: 44px; min-inline-size: 44px; }
 @media (any-pointer: coarse) { .terminal-hint .inline-command { min-block-size: 44px; min-inline-size: 44px; } }
 .inline-command { padding: 0; border: 0; background: transparent; color: var(--accent); font: inherit; cursor: pointer; text-decoration: underline; text-underline-offset: .15em; }
 .prompt { position: sticky; inset-block-end: 0; display: flex; align-items: baseline; gap: 1ch; padding-block: .6rem max(.6rem, env(safe-area-inset-bottom)); background: var(--page); }
@@ -215,7 +216,8 @@ html:has(.output .ascii-figure)::-webkit-scrollbar, .ascii-art::-webkit-scrollba
 .command-confirmation button { min-block-size: 44px; min-inline-size: 44px; }
 .help-list div { display: grid; grid-template-columns: 9ch minmax(0, 1fr); align-items: center; gap: .75rem; }
 .help-list .inline-command { text-align: start; }
-@media (pointer: coarse) {
+[data-touch-commands] .help-list .inline-command { inline-size: 100%; min-block-size: 44px; }
+@media (any-pointer: coarse) {
   .help-list .inline-command { inline-size: 100%; min-block-size: 44px; }
 }
 @media (hover: hover) and (pointer: fine) {
