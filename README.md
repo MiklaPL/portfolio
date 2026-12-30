@@ -4,7 +4,7 @@ A bilingual, terminal-style personal portfolio built with React. It’s a static
 
 **[Open the portfolio](https://miklapl.github.io/portfolio/)**
 
-[![Portfolio preview in Racing Yellow showing the About command, framed character portraits, and Mookla’s Raider.IO score](docs/terminal-preview-yellow.png)](https://miklapl.github.io/portfolio/)
+[![Portfolio preview in Racing Yellow showing the help command and the full list of available commands](docs/terminal-preview-yellow.png)](https://miklapl.github.io/portfolio/)
 
 ## Getting started
 
